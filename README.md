@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/paridhi628/DSA/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/paridhi628/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0658-find-k-closest-elements](https://github.com/paridhi628/DSA/tree/master/0658-find-k-closest-elements) |
+| [0682-baseball-game](https://github.com/paridhi628/DSA/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/paridhi628/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/paridhi628/DSA/tree/master/0724-find-pivot-index) |
 | [0877-stone-game](https://github.com/paridhi628/DSA/tree/master/0877-stone-game) |
@@ -352,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/paridhi628/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0412-fizz-buzz](https://github.com/paridhi628/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/paridhi628/DSA/tree/master/0415-add-strings) |
+| [0682-baseball-game](https://github.com/paridhi628/DSA/tree/master/0682-baseball-game) |
 | [1920-build-array-from-permutation](https://github.com/paridhi628/DSA/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/paridhi628/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2562-find-the-array-concatenation-value](https://github.com/paridhi628/DSA/tree/master/2562-find-the-array-concatenation-value) |
@@ -377,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/paridhi628/DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/paridhi628/DSA/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/paridhi628/DSA/tree/master/0445-add-two-numbers-ii) |
+| [0682-baseball-game](https://github.com/paridhi628/DSA/tree/master/0682-baseball-game) |
 | [2000-reverse-prefix-of-word](https://github.com/paridhi628/DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/paridhi628/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Enumeration
